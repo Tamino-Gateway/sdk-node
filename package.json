@@ -1,0 +1,46 @@
+{
+  "name": "@tamino-gateway/sdk",
+  "version": "1.0.0",
+  "description": "Official TypeScript/Node.js SDK for the Tamino payments API (/v1): Pix, boleto, cards, payouts, balance and webhooks.",
+  "license": "MIT",
+  "author": "Tamino <contato@tamino.com.br>",
+  "homepage": "https://docs.tamino.com.br/docs/sdks",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tamino-Gateway/sdk-node.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Tamino-Gateway/sdk-node/issues"
+  },
+  "keywords": ["tamino", "pix", "payments", "pagamentos", "boleto", "sdk"],
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": ["dist"],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.json",
+    "test": "jest",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.14",
+    "@types/node": "^20.14.9",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.2.5",
+    "typescript": "^5.5.4"
+  }
+}
