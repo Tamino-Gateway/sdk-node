@@ -1,6 +1,6 @@
 {
   "name": "@tamino-gateway/sdk",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Official TypeScript/Node.js SDK for the Tamino payments API (/v1): Pix, boleto, cards, payouts, balance and webhooks.",
   "license": "MIT",
   "author": "Tamino <contato@tamino.com.br>",
@@ -12,7 +12,14 @@
   "bugs": {
     "url": "https://github.com/Tamino-Gateway/sdk-node/issues"
   },
-  "keywords": ["tamino", "pix", "payments", "pagamentos", "boleto", "sdk"],
+  "keywords": [
+    "tamino",
+    "pix",
+    "payments",
+    "pagamentos",
+    "boleto",
+    "sdk"
+  ],
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "exports": {
@@ -22,7 +29,9 @@
     },
     "./package.json": "./package.json"
   },
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "sideEffects": false,
   "engines": {
     "node": ">=18"

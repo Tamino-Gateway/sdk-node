@@ -18,6 +18,12 @@ export interface Payout {
   netAmountInCents: number | null;
   /** `deducted`: a tarifa saiu do valor enviado. `separate`: foi debitada do saldo à parte. */
   feeMode: 'deducted' | 'separate' | null;
+  /**
+   * `true` quando a tarifa de `feeAmountInCents` voltou ao saldo junto com o valor (saque `failed`,
+   * ou `cancelled` antes de sair): nada foi cobrado. `false` no saque pago e no devolvido pelo banco
+   * do recebedor. Ausente em respostas de versões da API anteriores a 27/11/2026.
+   */
+  feeRefunded?: boolean;
   currency: 'BRL';
   pixKey: string;
   pixKeyType: string;
