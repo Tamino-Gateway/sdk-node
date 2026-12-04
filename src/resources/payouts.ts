@@ -24,6 +24,12 @@ export interface Payout {
    * do recebedor. Ausente em respostas de versões da API anteriores a 27/11/2026.
    */
   feeRefunded?: boolean;
+  /**
+   * Quanto voltou ao saldo quando o banco do recebedor devolveu o Pix depois de pago (`status:
+   * 'cancelled'`), em centavos; na devolução parcial, o valor parcial. `null` em qualquer outro saque.
+   * Ausente em respostas de versões da API anteriores a 04/12/2026.
+   */
+  returnedAmountInCents?: number | null;
   currency: 'BRL';
   pixKey: string;
   pixKeyType: string;
